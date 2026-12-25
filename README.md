@@ -1,12 +1,16 @@
 # Amr Yasser
 
-Fourth-year cybersecurity student at Beni Suef National University (graduating 2027), working on SOC operations and incident response.
+Fourth-year cybersecurity student at Beni Suef National University (graduating 2027), focused on SOC operations and incident response.
 
 ## What I work on
 
-- Alert triage and log analysis in Splunk, and traffic analysis in Wireshark
+- Alert triage and log analysis in Splunk, and network traffic analysis in Wireshark
 - Mapping findings to MITRE ATT&CK in recurring blue-team labs
 - Python tooling for log parsing and detection, standard library only
+
+## Experience
+
+**Cybersecurity Intern, SkillMe** (remote, current): weekly hands-on tasks in log analysis and detection; the Week 1 task produced LogSentry below.
 
 ## Projects
 
