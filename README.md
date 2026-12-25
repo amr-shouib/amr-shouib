@@ -1,6 +1,6 @@
 # Amr Yasser
 
-Fourth-year cybersecurity student at Beni Suef National University (graduating 2027), focused on SOC operations and incident response.
+SOC operations and incident response: alert triage, log analysis and incident investigation.
 
 ## What I work on
 
@@ -19,3 +19,7 @@ Fourth-year cybersecurity student at Beni Suef National University (graduating 2
 ## Certifications
 
 Nine certifications including CompTIA Security+, SANS SEC450 (Blue Team Fundamentals), TryHackMe SOC Level 1 and Cisco SOC.
+
+## Education
+
+**Beni Suef National University** — Cybersecurity, 2027.
