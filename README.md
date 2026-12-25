@@ -1,16 +1,17 @@
-## Hi there 👋
+# Amr Yasser
 
-<!--
-**amr-shouib/amr-shouib** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fourth-year cybersecurity student at Beni Suef National University (graduating 2027), working on SOC operations and incident response.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Alert triage and log analysis in Splunk, and traffic analysis in Wireshark
+- Mapping findings to MITRE ATT&CK in recurring blue-team labs
+- Python tooling for log parsing and detection, standard library only
+
+## Projects
+
+**[LogSentry](https://github.com/amr-shouib/logsentry)**: a Python parser and brute-force login detector for authentication logs, with regex-validated field extraction, burst detection and failed-then-success detection, and JSON and HTML reports.
+
+## Certifications
+
+Nine certifications including CompTIA Security+, SANS SEC450 (Blue Team Fundamentals), TryHackMe SOC Level 1 and Cisco SOC.
